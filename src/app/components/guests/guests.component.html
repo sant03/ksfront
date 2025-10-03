@@ -1,0 +1,56 @@
+<nav id="menu">
+    <div class="kase">
+      <p>KA</p>
+      <img id="heart" src="../../../assets/heart.svg" alt="" />
+      <p>SE</p>
+    </div>
+    <img
+    class="paper"
+    src="../../../assets/papel.png"
+    alt=""
+    style="transform: rotate(180deg)"
+    />
+  </nav>
+  <div class="guest-container">
+    <div class="flex" style="display: flex; align-items: center; gap: 1em;">
+        <img src="../../../assets/guests.svg" alt="" style="width: 50px;">
+        <h2>Guests</h2>
+    </div>
+      <button class="add-button" (click)="openForm()">Agregar invitado</button>
+    
+      <div class="guest-card" *ngFor="let guest of guests">
+        <div class="avatar">{{ guest.nombre.charAt(0) }}</div>
+        <div class="guest-info">
+          <h3>{{ guest.nombre }}</h3>
+          <p>Cupos asignados: {{ guest.cuposAsignados }}</p>
+          <p>Cupos confirmados: {{ guest.cuposConfirmados }}</p>
+        </div>
+        <div class="guest-actions">
+          <button (click)="editGuest(guest)">Editar</button>
+          <button (click)="deleteGuest(guest)">Eliminar</button>
+          <button (click)="shareLink(guest)">Compartir</button>
+        </div>
+      </div>
+    
+      <!-- Popup Form -->
+      <div class="popup popup-visible" [class.visible]="showForm">
+        <div class="popup-content">
+          <h2>{{ editingGuest ? 'Editar invitado' : 'Nuevo invitado' }}</h2>
+          <form >
+            <label>Nombre:</label>
+            <input type="text" [(ngModel)]="form.nombre" name="name" required />
+    
+            <label>Cupos asignados:</label>
+            <input type="number" [(ngModel)]="form.cuposAsignados" name="slots" required />
+    
+            <label>Cupos confirmados:</label>
+            <input type="number" [(ngModel)]="form.cuposConfirmados" name="confirmed" required />
+    
+            <div class="form-actions">
+              <button type="submit" (click)="createguest()">Guardar</button>
+              <button type="button" (click)="closeForm()">Cancelar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+</div>

@@ -1,9 +1,19 @@
 /* You can add global styles to this file, and also import other style files */
-body{
-    margin: 0;
-    background-color: #F5F2EF;
-    width: 100vw;
-    height: 100vh;
-    overflow: hidden;
-    overflow-y: scroll;
+/* You can add global styles to this file, and also import other style files */
+:root {
+  --color-terracota: #c75c3e;
+  --color-azul-profundo: #2c3e73;
+  --color-crema-calido: #f5e6d3;
+  --color-verde-salvia: #a3b18a;
+  --color-gris-cemento: #b0b0b0;
+  --color-blanco-suave: #f8f8f8;
+}
+
+body {
+  margin: 0;
+  background-color: #f5f2ef;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  overflow-y: scroll;
 }

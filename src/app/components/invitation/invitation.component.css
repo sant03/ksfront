@@ -1,0 +1,458 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lobster&display=swap");
+
+:root {
+  --color-terracota: #c75c3e;
+  --color-azul-profundo: #2c3e73;
+  --color-crema-calido: #f5e6d3;
+  --color-verde-salvia: #a3b18a;
+  --color-gris-cemento: #b0b0b0;
+  --color-blanco-suave: #f8f8f8;
+}
+
+main {
+  background-color: #f5f2ef;
+  min-width: 100%;
+  height: 100%;
+  display: inline-block;
+}
+
+p,
+hr,
+h2,
+h1 {
+  margin: 0;
+  pointer-events: none;
+}
+
+.flex {
+  display: flex;
+}
+
+.title {
+  font-weight: 400;
+  color: #2d2928;
+  font-size: 2em;
+}
+
+.small {
+  font-weight: bold;
+  font-size: 1em;
+  color: #2d2928;
+  font-family: "Quicksand", sans-serif;
+  letter-spacing: 2px;
+}
+
+#heart {
+  fill: #fd0071;
+}
+
+#menu,
+#couple,
+#rsvp,
+.personname,
+.title,
+.rosatext,
+.kase {
+  font-family: "Bebas Neue", sans-serif;
+}
+
+#menu {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  position: fixed;
+  top: 0;
+  z-index: 2;
+  background-color: transparent;
+  backdrop-filter: blur(5px);
+  border-bottom: 1px solid #2d292891;
+  padding: 1em;
+}
+
+#menu a {
+  box-sizing: border-box;
+  text-decoration: none;
+  font-size: 1em;
+  font-weight: 400;
+  color: #2d2928;
+}
+
+.kase {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2em;
+  color: #2d2928;
+  pointer-events: none;
+}
+
+#savethedate {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding-top: 5em;
+  background-image: url(../../../assets/fondo.png);
+  background-size: cover;
+}
+
+.date {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2em;
+}
+
+.circle {
+  width: 40%;
+  height: 100%;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.names {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.name {
+  font-size: 7em;
+  font-weight: 600;
+  font-family: "Dancing Script", cursive;
+  background: linear-gradient(90deg, #e2725b, #b5ead7, #f5f5dc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.paper {
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+}
+
+#couple {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3em;
+}
+
+.couplemembers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+}
+
+.couplemembers .person {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.personname {
+  font-weight: 400;
+  font-size: 2em;
+  color: #2d2928;
+}
+
+.rosatext {
+  color: var(--color-terracota);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.description {
+  font-family: "Quicksand", sans-serif;
+  white-space: break-spaces;
+  font-weight: 500;
+  line-height: 25px;
+  color: #433e3cb2;
+}
+#timeline {
+  margin-top: 2em;
+  display: flex;
+  flex-direction: column;
+  row-gap: 2em;
+  position: relative;
+  background-image: url(../../../assets/fondo2.png);
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+}
+
+.line {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.rounded {
+  width: 28px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: var(--color-terracota);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.5s ease;
+}
+
+.white-rounded {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: white;
+}
+
+.rounded:hover {
+  transform: scale(1.2);
+  transition: all 0.5s ease;
+}
+
+.history {
+  display: flex;
+  margin-left: 50px;
+  gap: 1em;
+}
+
+.year {
+  display: flex;
+  flex-direction: column;
+  width: 20%;
+  justify-content: space-between;
+}
+
+.yeardate {
+  font-family: "Quicksand", sans-serif;
+  font-size: 4em;
+  font-weight: bold;
+  color: transparent;
+  -webkit-text-stroke-width: 1px;
+  stroke-width: 1px;
+  -webkit-text-stroke-color: #d2cac3;
+  stroke: #d2cac3;
+}
+
+#people {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fffcf8;
+  position: relative;
+  gap: 3em;
+}
+
+.people {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-around;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile {
+  border: 2px solid var(--color-terracota);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+#whenandwhere {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  gap: 3em;
+}
+
+.when {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.cardate {
+  position: relative;
+}
+
+.day {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #2d2928;
+  color: white;
+  padding: 1em;
+  font-weight: 600;
+  font-family: "Bebas Neue", sans-serif;
+}
+
+.day {
+  letter-spacing: 3px;
+}
+
+#rsvp,
+#kase {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#kase {
+  width: 100%;
+  background-color: #fffcf8;
+  justify-content: space-evenly;
+  position: relative;
+  padding: 8em 0 4em 0;
+}
+
+.photocouple {
+  width: 100%;
+  height: 720px;
+  background-image: url(../../../assets/fondo3.png);
+  background-size: cover;
+  background-position-x: -25em;
+}
+
+.mobile,
+.menu {
+  display: none;
+}
+
+@media screen and (min-width: 320px) and (max-width: 850px) {
+  #menu {
+    justify-content: space-between;
+  }
+  #menu > a {
+    display: none;
+  }
+
+  .kase {
+    font-size: 4em;
+  }
+
+  .mobile {
+    display: none;
+    flex-direction: column;
+    background-color: white;
+    position: absolute;
+    width: 100%;
+    padding: 1.5em;
+    top: 7.5em;
+    left: 0;
+    gap: 1.5em;
+  }
+
+  .menu {
+    display: block;
+    border: none;
+    background-color: transparent;
+    width: 70px;
+  }
+
+  .menu img {
+    width: 100%;
+  }
+
+  #menu .mobile a {
+    font-size: 2em;
+    border-bottom: 1px solid lightgray;
+  }
+
+  #savethedate {
+    height: 100%;
+    justify-content: flex-start;
+    background-size: contain;
+  }
+
+  .couplemembers,
+  .history,
+  .people,
+  .when {
+    flex-wrap: wrap;
+  }
+
+  .people {
+    column-gap: 12em;
+    row-gap: 8em;
+  }
+
+  .circle {
+    width: 100%;
+    gap: 2em;
+  }
+
+  .name,
+  .title,
+  .yeardate {
+    font-size: 5em;
+  }
+
+  .rosatext {
+    font-size: 35px;
+  }
+
+  .personname {
+    font-size: 4em;
+  }
+
+  .description {
+    width: auto !important;
+    font-size: 30px;
+    line-height: 41px;
+  }
+
+  .year {
+    width: 100% !important;
+  }
+
+  .photocouple[_ngcontent-ng-c1215546695] {
+    background-position-x: -19em;
+  }
+
+  #timeline {
+    height: fit-content;
+    padding-bottom: 4em;
+  }
+
+  .small {
+    font-size: 3em;
+  }
+
+  .profile {
+    width: 20em;
+    height: 20em;
+  }
+
+  #kase {
+    flex-wrap: wrap-reverse;
+    justify-content: space-around;
+    gap: 2em;
+  }
+
+  #couple {
+    margin-top: 5em;
+  }
+}
